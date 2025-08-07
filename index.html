@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern To-Do App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>📝 To-Do List</h1>
+      <button id="theme-toggle">🌙</button>
+    </div>
+
+    <div class="input-area">
+      <input type="text" id="task-input" placeholder="Enter your task..." />
+      <input type="date" id="date-input" />
+      <input type="time" id="time-input" />
+      <select id="priority-select">
+        <option value="low">Low 🔵</option>
+        <option value="medium">Medium 🟡</option>
+        <option value="high">High 🔴</option>
+      </select>
+      <button id="add-btn">Add Task</button>
+    </div>
+
+    <div class="search-filter">
+      <input type="text" id="search-input" placeholder="🔍 Search tasks..." />
+      <select id="filter-status">
+        <option value="all">All</option>
+        <option value="completed">Completed</option>
+        <option value="pending">Pending</option>
+      </select>
+    </div>
+
+    <ul id="task-list"></ul>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

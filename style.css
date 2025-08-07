@@ -1,0 +1,143 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: linear-gradient(120deg, #2c3e50, #4ca1af);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.4s ease;
+}
+
+body.dark {
+  background: linear-gradient(120deg, #1e1e2f, #2d2d44);
+  color: white;
+}
+
+.container {
+  width: 95%;
+  max-width: 600px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(20px);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+#theme-toggle {
+  font-size: 20px;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.input-area,
+.search-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.input-area input,
+.input-area select,
+.search-filter input,
+.search-filter select {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  flex: 1;
+}
+
+#add-btn {
+  padding: 10px 20px;
+  background: #6c5ce7;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+}
+
+li {
+  background: rgba(255, 255, 255, 0.1);
+  border-left: 5px solid #ccc;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+li.done {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.task-info {
+  flex: 1;
+}
+
+.task-info small {
+  display: block;
+  font-size: 0.85em;
+  margin-top: 5px;
+  color: #ccc;
+}
+
+.low {
+  border-left-color: #00bcd4;
+}
+.medium {
+  border-left-color: #ffeb3b;
+}
+.high {
+  border-left-color: #f44336;
+}
+
+.task-actions button {
+  margin-left: 10px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+#status-text {
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+.progress-bar {
+  background: #444;
+  border-radius: 10px;
+  height: 10px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+#progress {
+  background: #00e676;
+  height: 100%;
+  width: 0%;
+  transition: width 0.3s;
+}
